@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hammer &amp; House — a curling match</title>
+<style>
+  html, body {
+    margin: 0;
+    min-height: 100%;
+    background: #0a1a2e;
+    display: grid;
+    place-items: center;
+    font-family: system-ui, sans-serif;
+  }
+  #rink {
+    width: min(100vw, calc(100vh * 16 / 9));
+    aspect-ratio: 16 / 9;
+    display: block;
+    cursor: crosshair;
+    touch-action: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="rink" width="1280" height="720"></canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
